@@ -1,0 +1,18 @@
+{
+  "version": "1.1.0",
+  "note": "Every asset lists its editable source and its production exports. Rebuild with: node scripts/build-brand.mjs",
+  "status": "Cards and signatures reproduce the approved designs; stationery, presentation and marketing assets are new in 1.1.0 and are derived from the design system, pending brand-owner approval.",
+  "assets": [
+    { "id": "business-card-front", "category": "business-cards", "approved": true, "source": "brand/business-cards/src/front.html", "exports": ["brand/business-cards/exports/card-front.pdf", "brand/business-cards/exports/card-front.png"] },
+    { "id": "business-card-back-ehsan", "category": "business-cards", "approved": true, "source": "brand/business-cards/src/back.html", "exports": ["brand/business-cards/exports/card-back-ehsan.pdf", "brand/business-cards/exports/card-back-ehsan.png"] },
+    { "id": "business-card-back-masi", "category": "business-cards", "approved": true, "source": "brand/business-cards/src/back.html", "exports": ["brand/business-cards/exports/card-back-masi.pdf", "brand/business-cards/exports/card-back-masi.png"] },
+    { "id": "email-signature-ehsan", "category": "email-signatures", "approved": true, "source": "brand/email-signatures/src/signature.template.html", "exports": ["brand/email-signatures/exports/signature-ehsan.html", "brand/email-signatures/exports/signature-ehsan.txt", "brand/email-signatures/exports/signature-ehsan-preview.png"] },
+    { "id": "email-signature-masi", "category": "email-signatures", "approved": true, "source": "brand/email-signatures/src/signature.template.html", "exports": ["brand/email-signatures/exports/signature-masi.html", "brand/email-signatures/exports/signature-masi.txt", "brand/email-signatures/exports/signature-masi-preview.png"] },
+    { "id": "letterhead-a4", "category": "stationery", "approved": false, "source": "brand/stationery/src/letterhead.html", "exports": ["brand/stationery/exports/letterhead-a4.pdf", "brand/stationery/exports/letterhead-a4.png"] },
+    { "id": "envelope-dl", "category": "stationery", "approved": false, "source": "brand/stationery/src/envelope.html", "exports": ["brand/stationery/exports/envelope-dl.pdf", "brand/stationery/exports/envelope-dl.png"] },
+    { "id": "deck-template", "category": "presentations", "approved": false, "source": "brand/presentations/src/deck.html", "exports": ["brand/presentations/exports/najah-ai-deck-template.pdf", "brand/presentations/exports/slide-01.png", "brand/presentations/exports/slide-05.png"] },
+    { "id": "social-avatar", "category": "marketing", "approved": false, "source": "brand/marketing/src/avatar.html", "exports": ["brand/marketing/exports/avatar.png"] },
+    { "id": "linkedin-cover", "category": "marketing", "approved": false, "source": "brand/marketing/src/linkedin-cover.html", "exports": ["brand/marketing/exports/linkedin-cover.png"] },
+    { "id": "social-share-image", "category": "marketing", "approved": false, "source": "brand/marketing/src/og-image.html", "exports": ["brand/marketing/exports/og-image.png"] }
+  ]
+}

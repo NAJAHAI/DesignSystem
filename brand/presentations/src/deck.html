@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NAJAH AI presentation template (16:9)</title>
+<link rel="stylesheet" href="../../brand.css">
+<style>
+/* 1920 x 1080 canvas. Each .slide is one page. */
+@page{size:1920px 1080px}
+body{background:var(--gray-900)}
+.slide{width:1920px;height:1080px;position:relative;overflow:hidden;page-break-after:always;background:var(--surface);color:var(--ink)}
+.slide.dark{background:var(--surface-inverse);color:var(--ink-inverse)}
+.pad{position:absolute;inset:96px 120px}
+.logo{position:absolute;left:120px;top:72px;height:56px}
+.num{position:absolute;right:120px;bottom:64px;font-size:20px;color:var(--ink-muted)}
+.dark .num{color:var(--ink-inverse-muted)}
+.eyebrow{font-family:var(--font-display);font-weight:700;font-size:20px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-muted)}
+.dark .eyebrow{color:var(--ink-inverse-muted)}
+.eyebrow::before{content:"";display:inline-block;width:48px;border-top:4px solid var(--accent);vertical-align:middle;margin-inline-end:20px}
+h1,h2{font-weight:700;letter-spacing:-.04em}
+.cover h1{position:absolute;left:120px;top:380px;font-size:132px;line-height:132px;max-width:1500px}
+.cover .eyebrow{position:absolute;left:120px;top:320px}
+.cover p{position:absolute;left:120px;bottom:96px;font-size:28px;color:var(--ink-inverse-muted)}
+.sec h1{position:absolute;left:120px;top:420px;font-size:112px;line-height:112px}
+.sec .index{position:absolute;left:120px;top:300px;font-size:200px;line-height:200px;font-weight:700;letter-spacing:-.05em;color:var(--gray-300)}
+.content h2{position:absolute;left:120px;top:210px;font-size:72px;line-height:76px;max-width:1500px}
+.content .eyebrow{position:absolute;left:120px;top:160px}
+.cols{position:absolute;left:120px;right:120px;top:440px;display:grid;grid-template-columns:repeat(3,1fr);gap:64px}
+.cols div{border-top:var(--border-strong) solid var(--ink);padding-top:28px}
+.cols h3{font-size:34px;line-height:40px;font-weight:700;letter-spacing:-.02em;margin-bottom:16px}
+.cols p{font-size:26px;line-height:38px;color:var(--ink-muted)}
+.stat{position:absolute;left:120px;top:300px}
+.stat b{display:block;font-size:320px;line-height:320px;font-weight:700;letter-spacing:-.06em}
+.stat span{font-size:36px;line-height:48px;color:var(--ink-muted);display:block;max-width:900px}
+.stat i{display:block;width:96px;border-top:8px solid var(--accent);margin-bottom:32px}
+.close h1{position:absolute;left:120px;top:400px;font-size:112px;line-height:112px}
+.close p{position:absolute;left:120px;top:660px;font-size:30px;line-height:44px;color:var(--ink-inverse-muted)}
+</style></head><body>
+<section class="slide dark cover"><img class="logo" src="../../../assets/logos/najah-logo-compact-on-dark.png" alt="NAJAH AI"><div class="eyebrow">Company presentation</div><h1>Build your own AI Department in Dubai.</h1><p>{{descriptor}}</p></section>
+<section class="slide sec"><img class="logo" src="../../../assets/logos/najah-logo-compact.png" alt="NAJAH AI"><div class="index">01</div><h1>Section title</h1><div class="num">2</div></section>
+<section class="slide content"><img class="logo" src="../../../assets/logos/najah-logo-compact.png" alt="NAJAH AI"><div class="eyebrow">Capabilities</div><h2>One clear statement per slide.</h2>
+<div class="cols"><div><h3>Infrastructure</h3><p>Private, custom AI infrastructure built around your data and your rules.</p></div><div><h3>Agents</h3><p>Enterprise AI agents that work as a department, not a demo.</p></div><div><h3>Operations</h3><p>Monitored, documented and handed over with full ownership.</p></div></div><div class="num">3</div></section>
+<section class="slide stat-slide"><img class="logo" src="../../../assets/logos/najah-logo-compact.png" alt="NAJAH AI"><div class="stat"><i></i><b>00</b><span>Replace with the one number that matters and one sentence of context.</span></div><div class="num">4</div></section>
+<section class="slide dark close"><img class="logo" src="../../../assets/logos/najah-logo-compact-on-dark.png" alt="NAJAH AI"><h1>Let's build it.</h1><p>{{web}}<br>{{email}}<br>{{location}}</p></section>
+</body></html>

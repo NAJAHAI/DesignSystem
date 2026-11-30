@@ -1,0 +1,18 @@
+{
+  "company": {
+    "brand": "NAJAH AI",
+    "legalEn": "ALNAJAH ALMUDAMUN TRADING CO. L.L.C",
+    "legalAr": "النجاح المضمون للتجارة ذ.م.م",
+    "web": "NajahAI.com",
+    "email": "Admin@NajahAI.com",
+    "url": "https://najahai.com",
+    "location": "UAE, Dubai",
+    "tagline": "Build your own AI Department in Dubai.",
+    "descriptor": "Custom AI Infrastructure & Private Enterprise AI Agents",
+    "department": "AI Department, Gebral"
+  },
+  "people": [
+    { "id": "ehsan", "name": "Ehsan Rahimi", "first": "Ehsan", "last": "Rahimi", "title": "Founder & Chief AI Officer", "phone": "+971 50 821 1104", "email": "Admin@NajahAI.com" },
+    { "id": "masi",  "name": "Masi Karimi",  "first": "Masi",  "last": "Karimi",  "title": "Product Manager",          "phone": "+971 58 570 1121", "email": "Contact@MasiKarimi.com" }
+  ]
+}

@@ -91,6 +91,32 @@ if (/#[0-9a-fA-F]{3,8}\b|rgba?\(|hsla?\(/.test(css)) fail('bundle.css must use t
 if (/gradient\(/.test(css)) fail('bundle.css must not use gradients (brand rule)');
 ok('bundle.css uses tokens only, no gradients');
 
+/* brand assets */
+{
+  const manifest = readJSON('brand/manifest.json');
+  if (manifest.version !== pkg.version) fail(`brand/manifest.json version ${manifest.version} must equal ${pkg.version}`);
+  const palette = new Set();
+  for (const th of themes) for (const t of tokens.color.tokens) palette.add(resolveColor(tokens, t.name, th));
+  for (const a of manifest.assets) {
+    for (const f of [a.source, ...a.exports]) if (!exists(f)) fail(`brand asset "${a.id}": missing ${f}`);
+    if (!/^brand\/[a-z-]+\/src\//.test(a.source) || !a.exports.every((e) => /^brand\/[a-z-]+\/exports\//.test(e))) fail(`brand asset "${a.id}" must live in src/ and exports/`);
+  }
+  const srcFiles = [];
+  const walk = (d) => { for (const n of fs.readdirSync(`${ROOT}/${d}`, { withFileTypes: true })) { const p = `${d}/${n.name}`; if (n.isDirectory()) walk(p); else srcFiles.push(p); } };
+  walk('brand');
+  for (const f of srcFiles.filter((x) => /\/src\/.*\.html$/.test(x) || x === 'brand/brand.css')) {
+    const t = read(f);
+    if (/gradient\(/.test(t) || /text-shadow|box-shadow|filter:\s*blur/.test(t)) fail(`${f}: gradients and glow are not allowed`);
+    const hex = t.match(/#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b/g) || [];
+    if (f.includes('email-signatures')) { for (const h of hex) if (!palette.has(h.toLowerCase())) fail(`${f}: ${h} is not a design system colour`); }
+    else if (hex.length) fail(`${f}: use token variables, found literal ${[...new Set(hex)].join(', ')}`);
+    const fonts = (t.match(/font-family:\s*([^;"}]+)/g) || []).filter((x) => !/var\(--font|Inter|Segoe/.test(x));
+    if (fonts.length) fail(`${f}: fonts must come from tokens: ${fonts.join(' | ')}`);
+  }
+  if (!exists('docs/brand-assets.md')) fail('missing docs/brand-assets.md');
+  ok(`${manifest.assets.length} brand assets: sources, exports, palette and font rules`);
+}
+
 /* docs and assets */
 for (const d of ['brand-guidelines', 'logo', 'languages', 'layout', 'accessibility', 'integration', 'versioning']) if (!exists(`docs/${d}.md`)) fail(`missing docs/${d}.md`);
 for (const a of ['najah-logo-lockup', 'najah-logo-primary', 'najah-logo-compact', 'najah-logo-symbol', 'najah-logo-compact-on-dark', 'najah-logo-primary-on-dark']) if (!exists(`assets/logos/${a}.png`)) fail(`missing logo ${a}.png`);

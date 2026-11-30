@@ -1,0 +1,12 @@
+/* NAJAH AI brand assets: shared rules. Token variables only (see ../tokens/tokens.css). */
+@import url("../tokens/tokens.css");
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--surface);color:var(--ink);font-family:var(--font-sans);-webkit-font-smoothing:antialiased}
+@page{margin:0}
+.ar{font-family:var(--font-arabic);direction:rtl}
+.mark{display:block}
+.wm{font-family:var(--font-display);font-weight:700;text-transform:uppercase}
+/* ruler: the brand motif. Ticks are drawn as inline SVG; the centre tick is emerald. */
+.tick{stroke:var(--line-major);stroke-width:1}
+.tick-major{stroke:var(--graphite);stroke-width:1.5}
+.tick-centre{stroke:var(--accent);stroke-width:3}

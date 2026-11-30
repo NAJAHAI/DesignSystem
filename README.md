@@ -2,7 +2,7 @@
 
 The official, single source of truth for the NAJAH AI visual identity (ALNAJAH ALMUDAMUN TRADING CO. L.L.C). Websites, apps, dashboards, products, presentations, documents and marketing content all build from this repository.
 
-**Current version:** 1.0.0 (see [CHANGELOG.md](CHANGELOG.md)).
+**Current version:** 1.1.0 (see [CHANGELOG.md](CHANGELOG.md)).
 
 ## What is inside
 
@@ -13,10 +13,11 @@ The official, single source of truth for the NAJAH AI visual identity (ALNAJAH A
 | `dist/tokens.resolved.json` | Every token resolved per theme, for design tools and native apps |
 | `fonts/` | Inter, Montserrat, Cairo and Vazirmatn as woff2 (OFL-1.1) |
 | `assets/logos/` | Logo renders (lockup, primary, compact, symbol, on-dark) |
+| `brand/` | Corporate assets: business cards, email signatures, stationery, presentation template, marketing; each with editable `src/` and production `exports/` (see [docs/brand-assets.md](docs/brand-assets.md)) |
 | `src/components/` | Component library: `bundle.js`, `bundle.css`, types, and per-component guidelines and previews |
 | `previews/` | Generated interactive previews; open `previews/index.html` |
 | `docs/` | Brand guidelines, logo, languages and RTL, layout, accessibility, integration, versioning |
-| `scripts/` | `build.mjs` (generate) and `validate.mjs` (check) |
+| `scripts/` | `build.mjs` (generate), `validate.mjs` (check), `build-brand.mjs` (render brand assets), `make-qr.py` (contact QR codes) |
 
 ## The brand in one screen
 
@@ -25,7 +26,7 @@ Pure White `#FFFFFF` and Carbon Black `#080808` are the primary colours, Graphit
 ## Use it
 
 ```
-npm install github:NAJAHAI/design-system#v1.0.0
+npm install github:NAJAHAI/DesignSystem#v1.1.0
 ```
 
 ```
@@ -39,11 +40,12 @@ Full instructions, including pinning, updating and rolling back, are in [docs/in
 
 ```
 npm run build      # regenerate tokens.css, dist/ and previews/
-npm run validate   # tokens, contrast, palette rules, components, generated files
+npm run validate   # tokens, contrast, palette rules, components, brand assets, generated files
+npm run build:brand  # re-render brand/ exports (needs Playwright and Chromium)
 ```
 
 Every change goes through a pull request that passes the `validate` workflow, updates `CHANGELOG.md` and follows [docs/versioning.md](docs/versioning.md). Never edit generated files by hand.
 
 ## Documentation
 
-[Brand guidelines](docs/brand-guidelines.md) · [Logo](docs/logo.md) · [Languages and RTL](docs/languages.md) · [Layout](docs/layout.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md) · [Versioning](docs/versioning.md)
+[Brand guidelines](docs/brand-guidelines.md) · [Logo](docs/logo.md) · [Languages and RTL](docs/languages.md) · [Layout](docs/layout.md) · [Accessibility](docs/accessibility.md) · [Brand assets](docs/brand-assets.md) · [Integration](docs/integration.md) · [Versioning](docs/versioning.md)

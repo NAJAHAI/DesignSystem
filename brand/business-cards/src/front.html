@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NAJAH AI business card: front</title>
+<link rel="stylesheet" href="../../brand.css">
+<style>
+/* 3.5 x 2 in at 300 dpi design grid: 1050 x 600 */
+body{width:1050px;height:600px;display:grid;grid-template-columns:742px 1fr;overflow:hidden}
+.left{background:var(--surface-inverse);color:var(--ink-inverse);position:relative}
+.name{position:absolute;inset-inline:0;top:228px;text-align:center}
+.name .wm{font-size:104px;line-height:104px;letter-spacing:.06em;margin-inline-start:.06em}
+.legal{font-family:var(--font-display);font-weight:700;font-size:15px;letter-spacing:.18em;margin-top:18px;text-transform:uppercase}
+.legal-ar{font-size:22px;line-height:30px;margin-top:6px;letter-spacing:.2em;word-spacing:.5em}
+.bottom{position:absolute;left:0;right:0;bottom:48px;text-align:center}
+.bottom b{display:block;font-weight:500;font-size:22px;line-height:28px}
+.bottom span{display:block;font-size:19px;line-height:28px;color:var(--ink-inverse-muted)}
+.right{position:relative;background:var(--surface);color:var(--ink)}
+.stack{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px}
+.stack div{font-family:var(--font-display);font-weight:700;line-height:1;letter-spacing:.04em}
+.fade-1{font-size:30px;color:var(--gray-200)}.fade-2{font-size:46px;color:var(--gray-300)}.fade-3{font-size:54px;color:var(--gray-400)}
+.fade-4{font-size:100px;color:var(--ink);padding:10px 0}.fade-5{font-size:54px;color:var(--gray-400)}.fade-6{font-size:46px;color:var(--gray-300)}.fade-7{font-size:30px;color:var(--gray-200)}
+svg.ticks{position:absolute;inset:0;width:100%;height:100%}
+</style></head><body>
+<div class="left">
+  <div class="name"><div class="wm">Najah</div>
+    <div class="legal">Alnajah Almudamun Trading Co. L.L.C</div>
+    <div class="ar legal-ar">النجاح المضمون للتجارة ذ.م.م</div></div>
+  <div class="bottom"><b>{{department}}</b><span>{{descriptor}}</span></div>
+</div>
+<div class="right">
+  <svg class="ticks" viewBox="0 0 308 600" preserveAspectRatio="none">{{ticks}}</svg>
+  <div class="stack"><div class="fade-1">SI</div><div class="fade-2">AGI</div><div class="fade-3">RI</div><div class="fade-4">AI</div><div class="fade-5">DI</div><div class="fade-6">BI</div><div class="fade-7">ML</div></div>
+</div>
+</body></html>

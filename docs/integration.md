@@ -1,11 +1,11 @@
 # Integration
 
-The repository `NAJAHAI/design-system` is the single source of truth. Consume it by version tag, never by branch.
+The repository `NAJAHAI/DesignSystem` is the single source of truth. Consume it by version tag, never by branch.
 
 ## Install, pinned
 
 ```
-npm install github:NAJAHAI/design-system#v1.0.0
+npm install github:NAJAHAI/DesignSystem#v1.1.0
 ```
 
 The repository is private: give CI and developers read access (a deploy key or a fine-grained token with `Contents: read`). Alternatives: vendor the `tokens/`, `fonts/` and `src/components/` folders at a tag with `git subtree`, or publish the package to a private registry.

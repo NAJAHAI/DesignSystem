@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NAJAH AI envelope (DL 220 x 110 mm)</title>
+<link rel="stylesheet" href="../../brand.css">
+<style>
+/* DL 220x110mm at 96 dpi = 832 x 416 */
+body{width:832px;height:416px;position:relative;overflow:hidden}
+.logo{position:absolute;left:40px;top:36px;height:44px}
+.from{position:absolute;left:40px;top:96px;font-size:11px;line-height:16px;color:var(--ink-muted)}
+.to{position:absolute;left:380px;top:190px;font-size:15px;line-height:24px;color:var(--ink)}
+.to span{color:var(--ink-muted)}
+.edge{position:absolute;left:40px;right:40px;bottom:30px;border-top:var(--border-hairline) solid var(--line);font-size:10px;line-height:14px;color:var(--ink-muted);padding-top:8px;display:flex;justify-content:space-between}
+.edge i{position:absolute;left:0;top:-2px;width:48px;border-top:var(--border-strong) solid var(--accent)}
+</style></head><body>
+<img class="logo" src="../../../assets/logos/najah-logo-compact.png" alt="NAJAH AI">
+<div class="from">{{legalEn}}<br>{{location}}</div>
+<div class="to"><span>To</span><br>Recipient name<br>Company<br>Address</div>
+<div class="edge"><i></i><span>{{web}}</span><span>{{email}}</span></div>
+</body></html>
