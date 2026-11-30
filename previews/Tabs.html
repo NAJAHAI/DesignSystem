@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAJAH AI / Tabs</title><link rel="stylesheet" href="../tokens/tokens.css"><link rel="stylesheet" href="../src/components/bundle.css"><script>(function(){var q=new URLSearchParams(location.search);var d=document.documentElement;d.setAttribute('data-theme',q.get('theme')||'light');d.setAttribute('dir',q.get('dir')||'ltr');d.setAttribute('lang',q.get('lang')||(q.get('dir')==='rtl'?'ar':'en'));})();</script>
+<style>
+html,body{margin:0}
+body{padding:24px;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.wrap{max-width:640px}
+</style><script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script><script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script><script src="../src/components/bundle.js"></script></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function App(){return h('div',{className:'wrap'},h(N.Tabs,{label:'Industries',items:[
+ {id:'health',label:'Healthcare',content:h('p',{className:'body',style:{margin:0}},'Administrative support only: scheduling, intake and follow-up. No diagnosis.')},
+ {id:'retail',label:'Retail',content:h('p',{className:'body',style:{margin:0}},'Customer service and appointment booking agents for stores and showrooms.')},
+ {id:'real',label:'Real estate',content:h('p',{className:'body',style:{margin:0}},'Enquiry handling and viewing coordination.')}]}));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

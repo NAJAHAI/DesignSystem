@@ -1,0 +1,20 @@
+<!-- @dsCard group="Forms" height=520 subtitle="Input, textarea, error, RTL" -->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{padding:24px;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:720px}
+</style></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function App(){return h('div',{className:'grid'},
+ h(N.Field,{label:'Work email',type:'email',placeholder:'name@company.com',hint:'We reply within one working day.',required:true}),
+ h(N.Field,{label:'Work email',type:'email',defaultValue:'name@company',error:'Enter a complete email address.'}),
+ h(N.Field,{label:'What should the agent do?',multiline:true,placeholder:'Describe the task in a few sentences.'}),
+ h('div',{dir:'rtl',lang:'fa'},h(N.Field,{label:'نام سازمان',dir:'rtl',lang:'fa',placeholder:'نام شرکت',hint:'نام رسمی شرکت را وارد کنید.'})));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

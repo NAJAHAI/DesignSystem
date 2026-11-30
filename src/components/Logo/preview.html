@@ -1,0 +1,29 @@
+<!-- @dsCard group="Brand" height=640 subtitle="Four forms, two tones" -->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{padding:24px;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.row{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.dark{background:var(--surface-inverse);padding:24px;margin-top:24px}
+.cap{font-size:12px;line-height:16px;color:var(--ink-muted);margin-top:8px}.dark .cap{color:var(--ink-inverse-muted)}
+</style></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function Item(p){return h('div',null,p.children,h('div',{className:'cap'},p.label));}
+function App(){return h('div',null,
+ h('div',{className:'row'},
+  h(Item,{label:'primary'},h(N.Logo,{variant:'primary',scale:0.6})),
+  h(Item,{label:'lockup'},h(N.Logo,{variant:'lockup',scale:0.6}))),
+ h('div',{className:'row',style:{marginTop:24}},
+  h(Item,{label:'compact'},h(N.Logo,{variant:'compact',scale:0.7})),
+  h(Item,{label:'symbol'},h(N.Logo,{variant:'symbol',scale:0.4})),
+  h(Item,{label:'primary, accent={false} (single ink)'},h(N.Logo,{variant:'primary',scale:0.4,accent:false}))),
+ h('div',{className:'dark'},h('div',{className:'row'},
+  h(Item,{label:'inverse / compact'},h(N.Logo,{variant:'compact',scale:0.7,tone:'inverse'})),
+  h(Item,{label:'inverse / primary'},h(N.Logo,{variant:'primary',scale:0.45,tone:'inverse'})))));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

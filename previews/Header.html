@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAJAH AI / Header</title><link rel="stylesheet" href="../tokens/tokens.css"><link rel="stylesheet" href="../src/components/bundle.css"><script>(function(){var q=new URLSearchParams(location.search);var d=document.documentElement;d.setAttribute('data-theme',q.get('theme')||'light');d.setAttribute('dir',q.get('dir')||'ltr');d.setAttribute('lang',q.get('lang')||(q.get('dir')==='rtl'?'ar':'en'));})();</script>
+<style>
+html,body{margin:0}
+body{padding:0;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+
+</style><script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script><script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script><script src="../src/components/bundle.js"></script></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function App(){return h(N.Header,{nav:[{label:'Solutions',href:'#',current:true},{label:'AI agents',href:'#'},{label:'Enterprise',href:'#'},{label:'Industries',href:'#'}],
+ languages:[{code:'en',label:'EN',current:true},{code:'ar',label:'\u0627\u0644\u0639\u0631\u0628\u064a\u0629'},{code:'fa',label:'\u0641\u0627\u0631\u0633\u06cc'}],
+ cta:h(N.Button,{size:'sm',variant:'accent'},'Build Your AI Department')});}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

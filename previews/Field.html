@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAJAH AI / Field</title><link rel="stylesheet" href="../tokens/tokens.css"><link rel="stylesheet" href="../src/components/bundle.css"><script>(function(){var q=new URLSearchParams(location.search);var d=document.documentElement;d.setAttribute('data-theme',q.get('theme')||'light');d.setAttribute('dir',q.get('dir')||'ltr');d.setAttribute('lang',q.get('lang')||(q.get('dir')==='rtl'?'ar':'en'));})();</script>
+<style>
+html,body{margin:0}
+body{padding:24px;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:720px}
+</style><script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script><script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script><script src="../src/components/bundle.js"></script></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function App(){return h('div',{className:'grid'},
+ h(N.Field,{label:'Work email',type:'email',placeholder:'name@company.com',hint:'We reply within one working day.',required:true}),
+ h(N.Field,{label:'Work email',type:'email',defaultValue:'name@company',error:'Enter a complete email address.'}),
+ h(N.Field,{label:'What should the agent do?',multiline:true,placeholder:'Describe the task in a few sentences.'}),
+ h('div',{dir:'rtl',lang:'fa'},h(N.Field,{label:'نام سازمان',dir:'rtl',lang:'fa',placeholder:'نام شرکت',hint:'نام رسمی شرکت را وارد کنید.'})));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

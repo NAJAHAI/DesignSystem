@@ -1,0 +1,19 @@
+<!-- @dsCard group="Navigation" height=260 subtitle="Underline tabs, keyboard operable" -->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{padding:24px;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.wrap{max-width:640px}
+</style></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function App(){return h('div',{className:'wrap'},h(N.Tabs,{label:'Industries',items:[
+ {id:'health',label:'Healthcare',content:h('p',{className:'body',style:{margin:0}},'Administrative support only: scheduling, intake and follow-up. No diagnosis.')},
+ {id:'retail',label:'Retail',content:h('p',{className:'body',style:{margin:0}},'Customer service and appointment booking agents for stores and showrooms.')},
+ {id:'real',label:'Real estate',content:h('p',{className:'body',style:{margin:0}},'Enquiry handling and viewing coordination.')}]}));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

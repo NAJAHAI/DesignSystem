@@ -1,0 +1,20 @@
+<!-- @dsCard group="Feedback" height=420 subtitle="Info, success, warning, error" -->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{padding:24px;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.stack{display:grid;gap:12px;max-width:640px}
+</style></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function App(){return h('div',{className:'stack'},
+ h(N.Notice,{tone:'info',title:'Healthcare agents handle administrative tasks only.'},'They do not diagnose or give clinical advice.'),
+ h(N.Notice,{tone:'success',title:'Request received.'},'An AI architect will reply within one working day.'),
+ h(N.Notice,{tone:'warning',title:'Scope changes need a new proposal.'}),
+ h(N.Notice,{tone:'danger',title:'Enter a complete email address.',onDismiss:function(){}}));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

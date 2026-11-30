@@ -1,0 +1,24 @@
+{
+  "name": "@najahai/design-system",
+  "version": "1.0.0",
+  "description": "NAJAH AI design system: tokens, fonts, logos, components and guidelines. Single source of truth for the company's visual identity.",
+  "private": true,
+  "license": "UNLICENSED",
+  "repository": { "type": "git", "url": "git+https://github.com/NAJAHAI/design-system.git" },
+  "type": "module",
+  "files": ["tokens", "fonts", "assets", "src/components", "dist", "previews", "docs"],
+  "exports": {
+    "./tokens.css": "./tokens/tokens.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./tokens.resolved.json": "./dist/tokens.resolved.json",
+    "./components/bundle.js": "./src/components/bundle.js",
+    "./components/bundle.css": "./src/components/bundle.css",
+    "./components/index.d.ts": "./src/components/index.d.ts"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "check": "node scripts/build.mjs && node scripts/validate.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

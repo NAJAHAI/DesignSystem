@@ -1,0 +1,18 @@
+<!-- @dsCard group="Layout" height=520 subtitle="Inverse hero with the ruler" -->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{padding:0;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+
+</style></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function App(){return h(N.Hero,{tone:'inverse',eyebrow:'NAJAH AI',title:'Build your own AI Department in Dubai.',
+ lead:'We design, deploy and run private AI agents and infrastructure for individuals, clinics and organisations, mainly in the UAE.',
+ actions:[h(N.Button,{key:'a',variant:'accent',arrow:true,size:'lg'},'Build Your AI Department'),h(N.Button,{key:'b',variant:'inverse',size:'lg'},'Explore AI Solutions')]});}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

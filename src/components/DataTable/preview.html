@@ -1,0 +1,17 @@
+<!-- @dsCard group="Data" height=420 subtitle="Semantic table with row headers" -->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{padding:24px;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.wrap{max-width:560px}
+</style></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+var rows=[['1','Discover'],['2','Design'],['3','Configure'],['4','Deploy'],['5','Integrate'],['6','Evaluate'],['7','Operate'],['8','Scale']].map(function(r){return{id:r[0],step:r[0],phase:r[1]};});
+function App(){return h('div',{className:'wrap'},h(N.DataTable,{caption:'How an engagement runs',columns:[{key:'phase',header:'Phase'},{key:'step',header:'Step',align:'end'}],rows:rows}));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

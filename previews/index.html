@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAJAH AI design system: component previews</title><link rel="stylesheet" href="../tokens/tokens.css"><link rel="stylesheet" href="../src/components/bundle.css"><script>(function(){var q=new URLSearchParams(location.search);var d=document.documentElement;d.setAttribute('data-theme',q.get('theme')||'light');d.setAttribute('dir',q.get('dir')||'ltr');d.setAttribute('lang',q.get('lang')||(q.get('dir')==='rtl'?'ar':'en'));})();</script><style>
+body{margin:0;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:12px 24px;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar strong{margin-inline-end:auto}.bar button{min-height:36px;padding:0 14px;font:inherit;font-weight:600;background:transparent;color:var(--ink);border:2px solid var(--ink);cursor:pointer}
+.bar button[aria-pressed="true"]{background:var(--ink);color:var(--ink-inverse)}
+.bar :focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
+main{display:grid;gap:32px;padding:24px;max-width:1200px;margin:0 auto}
+h2{margin:0 0 8px;font-size:20px}iframe{width:100%;border:1px solid var(--line);background:var(--surface)}
+</style></head><body>
+<div class="bar"><strong>NAJAH AI design system v1.0.0</strong>
+<span>Theme</span><button data-k="theme" data-v="light">Light</button><button data-k="theme" data-v="dark">Dark</button>
+<span>Direction</span><button data-k="dir" data-v="ltr">LTR</button><button data-k="dir" data-v="rtl">RTL</button></div>
+<main><section><h2>Badge</h2><iframe title="Badge preview" src="Badge.html" height="120"></iframe></section><section><h2>Button</h2><iframe title="Button preview" src="Button.html" height="340"></iframe></section><section><h2>Card</h2><iframe title="Card preview" src="Card.html" height="360"></iframe></section><section><h2>DataTable</h2><iframe title="DataTable preview" src="DataTable.html" height="420"></iframe></section><section><h2>Field</h2><iframe title="Field preview" src="Field.html" height="520"></iframe></section><section><h2>Footer</h2><iframe title="Footer preview" src="Footer.html" height="420"></iframe></section><section><h2>Header</h2><iframe title="Header preview" src="Header.html" height="160"></iframe></section><section><h2>Hero</h2><iframe title="Hero preview" src="Hero.html" height="520"></iframe></section><section><h2>Logo</h2><iframe title="Logo preview" src="Logo.html" height="640"></iframe></section><section><h2>Notice</h2><iframe title="Notice preview" src="Notice.html" height="420"></iframe></section><section><h2>Ruler</h2><iframe title="Ruler preview" src="Ruler.html" height="420"></iframe></section><section><h2>Section</h2><iframe title="Section preview" src="Section.html" height="420"></iframe></section><section><h2>Tabs</h2><iframe title="Tabs preview" src="Tabs.html" height="260"></iframe></section></main>
+<script>(function(){var q=new URLSearchParams(location.search);var st={theme:q.get('theme')||'light',dir:q.get('dir')||'ltr'};
+function apply(){var d=document.documentElement;d.setAttribute('data-theme',st.theme);d.setAttribute('dir',st.dir);
+document.querySelectorAll('button[data-k]').forEach(function(b){b.setAttribute('aria-pressed',String(st[b.dataset.k]===b.dataset.v));});
+document.querySelectorAll('iframe').forEach(function(f){var u=f.getAttribute('src').split('?')[0];f.setAttribute('src',u+'?theme='+st.theme+'&dir='+st.dir);});}
+document.querySelectorAll('button[data-k]').forEach(function(b){b.addEventListener('click',function(){st[b.dataset.k]=b.dataset.v;apply();});});apply();})();</script>
+</body></html>

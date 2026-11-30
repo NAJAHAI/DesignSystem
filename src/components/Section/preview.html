@@ -1,0 +1,20 @@
+<!-- @dsCard group="Layout" height=420 subtitle="Content band with eyebrow, title and lead" -->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{padding:0;background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+</style></head><body>
+<div id="root"></div>
+<script>
+(function(){
+var N = window.Najah, h = React.createElement;
+function App(){return h(N.Section,{tone:'sunken',eyebrow:'Solutions',title:'Five levels, one governance model.',lead:'Each level adds scope, never removes control.'},
+ h('div',{className:'grid'},
+  h(N.Card,{eyebrow:'Level 1',title:'Personal AI'},'A private assistant for one person.'),
+  h(N.Card,{eyebrow:'Level 2',title:'AI Business'},'Agents for a small team.'),
+  h(N.Card,{eyebrow:'Level 3',title:'AI Department'},'Specialists working together.')));}
+ReactDOM.createRoot(document.getElementById('root')).render(h(App));
+})();
+</script></body></html>

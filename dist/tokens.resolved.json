@@ -1,0 +1,400 @@
+{
+  "name": "NAJAH AI",
+  "version": "1.0.0",
+  "themes": {
+    "light": {
+      "white": "#ffffff",
+      "carbon": "#080808",
+      "graphite": "#666666",
+      "emerald": "#00e676",
+      "gray-50": "#f5f5f5",
+      "gray-100": "#ebebeb",
+      "gray-200": "#e2e2e2",
+      "gray-300": "#cfcfcf",
+      "gray-400": "#b8b8b8",
+      "gray-500": "#a3a3a3",
+      "gray-600": "#8a8a8a",
+      "gray-800": "#3d3d3d",
+      "gray-850": "#2a2a2a",
+      "gray-900": "#161616",
+      "gray-950": "#111111",
+      "surface": "#ffffff",
+      "surface-sunken": "#f5f5f5",
+      "surface-raised": "#ffffff",
+      "surface-inverse": "#080808",
+      "ink": "#080808",
+      "ink-muted": "#666666",
+      "ink-inverse": "#ffffff",
+      "ink-inverse-muted": "#b8b8b8",
+      "accent": "#00e676",
+      "on-accent": "#080808",
+      "line": "#e2e2e2",
+      "line-major": "#b8b8b8",
+      "border-control": "#666666",
+      "focus-ring": "#080808",
+      "action-bg": "#080808",
+      "action-fg": "#ffffff",
+      "action-bg-hover": "#2b2b2b",
+      "danger": "#b42318",
+      "danger-bg": "#fdecea",
+      "success": "#0a6c74",
+      "success-bg": "#e3f4f5",
+      "warning": "#8a4b00",
+      "warning-bg": "#fff4e0"
+    },
+    "dark": {
+      "white": "#ffffff",
+      "carbon": "#080808",
+      "graphite": "#666666",
+      "emerald": "#00e676",
+      "gray-50": "#f5f5f5",
+      "gray-100": "#ebebeb",
+      "gray-200": "#e2e2e2",
+      "gray-300": "#cfcfcf",
+      "gray-400": "#b8b8b8",
+      "gray-500": "#a3a3a3",
+      "gray-600": "#8a8a8a",
+      "gray-800": "#3d3d3d",
+      "gray-850": "#2a2a2a",
+      "gray-900": "#161616",
+      "gray-950": "#111111",
+      "surface": "#080808",
+      "surface-sunken": "#111111",
+      "surface-raised": "#161616",
+      "surface-inverse": "#ffffff",
+      "ink": "#ffffff",
+      "ink-muted": "#a3a3a3",
+      "ink-inverse": "#080808",
+      "ink-inverse-muted": "#666666",
+      "accent": "#00e676",
+      "on-accent": "#080808",
+      "line": "#2a2a2a",
+      "line-major": "#3d3d3d",
+      "border-control": "#8a8a8a",
+      "focus-ring": "#00e676",
+      "action-bg": "#ffffff",
+      "action-fg": "#080808",
+      "action-bg-hover": "#e0e0e0",
+      "danger": "#ff8f85",
+      "danger-bg": "#3a1512",
+      "success": "#6fd6dd",
+      "success-bg": "#0c2a2c",
+      "warning": "#f2b35c",
+      "warning-bg": "#33240a"
+    }
+  },
+  "space": {
+    "space-1": "4px",
+    "space-2": "8px",
+    "space-3": "12px",
+    "space-4": "16px",
+    "space-5": "24px",
+    "space-6": "32px",
+    "space-7": "48px",
+    "space-8": "64px",
+    "space-9": "96px"
+  },
+  "radius": {
+    "radius-none": "0",
+    "radius-sm": "2px",
+    "radius-md": "4px"
+  },
+  "border": {
+    "border-hairline": "1px",
+    "border-strong": "2px",
+    "border-frame": "4px"
+  },
+  "size": {
+    "control-sm": "36px",
+    "control-md": "44px",
+    "control-lg": "52px",
+    "container-max": "1200px",
+    "header-height": "72px",
+    "gutter-sm": "16px",
+    "gutter-lg": "32px"
+  },
+  "breakpoint": {
+    "bp-sm": "640px",
+    "bp-md": "768px",
+    "bp-lg": "1024px",
+    "bp-xl": "1280px",
+    "bp-2xl": "1536px"
+  },
+  "opacity": {
+    "opacity-disabled": "0.4"
+  },
+  "shadow": {
+    "light": {
+      "shadow-raised": "0 1px 2px rgba(10,10,10,0.08)",
+      "shadow-overlay": "0 12px 32px rgba(10,10,10,0.16)"
+    },
+    "dark": {
+      "shadow-raised": "none",
+      "shadow-overlay": "0 12px 32px rgba(0,0,0,0.6)"
+    }
+  },
+  "type": {
+    "fonts": [
+      {
+        "family": "Inter",
+        "file": "fonts/inter-latin-400-normal.woff2",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF"
+      },
+      {
+        "family": "Inter",
+        "file": "fonts/inter-latin-500-normal.woff2",
+        "weight": "500",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF"
+      },
+      {
+        "family": "Inter",
+        "file": "fonts/inter-latin-600-normal.woff2",
+        "weight": "600",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF"
+      },
+      {
+        "family": "Inter",
+        "file": "fonts/inter-latin-700-normal.woff2",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF"
+      },
+      {
+        "family": "Montserrat",
+        "file": "fonts/montserrat-latin-700-normal.woff2",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF"
+      },
+      {
+        "family": "Cairo",
+        "file": "fonts/cairo-arabic-400-normal.woff2",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC"
+      },
+      {
+        "family": "Cairo",
+        "file": "fonts/cairo-arabic-700-normal.woff2",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC"
+      },
+      {
+        "family": "Cairo",
+        "file": "fonts/cairo-latin-400-normal.woff2",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF"
+      },
+      {
+        "family": "Cairo",
+        "file": "fonts/cairo-latin-700-normal.woff2",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF"
+      },
+      {
+        "family": "Vazirmatn",
+        "file": "fonts/vazirmatn-arabic-400-normal.woff2",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC"
+      },
+      {
+        "family": "Vazirmatn",
+        "file": "fonts/vazirmatn-arabic-700-normal.woff2",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC"
+      }
+    ],
+    "families": {
+      "sans": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "\"Montserrat\", \"Inter\", system-ui, sans-serif",
+      "arabic": "\"Cairo\", \"Noto Naskh Arabic\", Tahoma, sans-serif",
+      "persian": "\"Vazirmatn\", \"Cairo\", Tahoma, sans-serif"
+    },
+    "groups": [
+      {
+        "name": "Headings",
+        "family": "sans",
+        "styles": [
+          {
+            "name": "display",
+            "fontSize": "80px",
+            "lineHeight": "80px",
+            "fontWeight": 700,
+            "letterSpacing": "-0.04em",
+            "sample": "Build your own AI Department.",
+            "usage": "Hero headline on desktop. One per page, in place of h1."
+          },
+          {
+            "name": "display-sm",
+            "fontSize": "44px",
+            "lineHeight": "46px",
+            "fontWeight": 700,
+            "letterSpacing": "-0.035em",
+            "sample": "Build your own AI Department.",
+            "usage": "Hero headline below 768px."
+          },
+          {
+            "name": "h1",
+            "fontSize": "56px",
+            "lineHeight": "60px",
+            "fontWeight": 700,
+            "letterSpacing": "-0.03em",
+            "sample": "Build your own AI Department.",
+            "usage": "One per page when there is no hero: page headline."
+          },
+          {
+            "name": "h2",
+            "fontSize": "40px",
+            "lineHeight": "46px",
+            "fontWeight": 700,
+            "letterSpacing": "-0.025em",
+            "sample": "Permissions before automation.",
+            "usage": "Section titles."
+          },
+          {
+            "name": "h3",
+            "fontSize": "28px",
+            "lineHeight": "34px",
+            "fontWeight": 700,
+            "letterSpacing": "-0.02em",
+            "sample": "Private enterprise AI",
+            "usage": "Card and panel titles."
+          },
+          {
+            "name": "h4",
+            "fontSize": "20px",
+            "lineHeight": "28px",
+            "fontWeight": 600,
+            "letterSpacing": "-0.01em",
+            "sample": "Deployment models",
+            "usage": "Sub-sections, table captions."
+          }
+        ]
+      },
+      {
+        "name": "Text",
+        "family": "sans",
+        "styles": [
+          {
+            "name": "body-lg",
+            "fontSize": "18px",
+            "lineHeight": "28px",
+            "fontWeight": 400,
+            "sample": "We design, deploy and operate private AI agents for organisations in the UAE.",
+            "usage": "Lead paragraphs."
+          },
+          {
+            "name": "body",
+            "fontSize": "16px",
+            "lineHeight": "24px",
+            "fontWeight": 400,
+            "sample": "Each agent works inside the permissions you grant it.",
+            "usage": "Default text."
+          },
+          {
+            "name": "body-sm",
+            "fontSize": "14px",
+            "lineHeight": "20px",
+            "fontWeight": 400,
+            "sample": "Scopes are agreed in a proposal, not a price list.",
+            "usage": "Dense UI, table cells, helper text."
+          },
+          {
+            "name": "caption",
+            "fontSize": "12px",
+            "lineHeight": "16px",
+            "fontWeight": 500,
+            "letterSpacing": "0.01em",
+            "sample": "Updated 24 Nov 2026",
+            "usage": "Metadata, legends, legal lines."
+          },
+          {
+            "name": "button",
+            "fontSize": "15px",
+            "lineHeight": "20px",
+            "fontWeight": 600,
+            "sample": "Build your AI Department",
+            "usage": "Button labels."
+          }
+        ]
+      },
+      {
+        "name": "Wordmark",
+        "family": "display",
+        "styles": [
+          {
+            "name": "eyebrow",
+            "fontSize": "13px",
+            "lineHeight": "16px",
+            "fontWeight": 700,
+            "letterSpacing": "0.18em",
+            "sample": "ALNAJAH ALMUDAMUN TRADING CO. L.L.C",
+            "usage": "Uppercase labels and the legal name, as set on the logo lockup."
+          },
+          {
+            "name": "wordmark-md",
+            "fontSize": "32px",
+            "lineHeight": "32px",
+            "fontWeight": 700,
+            "letterSpacing": "0.08em",
+            "sample": "NAJAH",
+            "usage": "Live-text wordmark when the logo asset cannot be used. Uppercase only."
+          }
+        ]
+      },
+      {
+        "name": "Arabic",
+        "family": "arabic",
+        "styles": [
+          {
+            "name": "ar-h2",
+            "fontSize": "36px",
+            "lineHeight": "52px",
+            "fontWeight": 700,
+            "sample": "النجاح المضمون للتجارة ذ.م.م",
+            "usage": "Arabic section titles. Right-to-left. No letter-spacing."
+          },
+          {
+            "name": "ar-body",
+            "fontSize": "17px",
+            "lineHeight": "30px",
+            "fontWeight": 400,
+            "sample": "نصمم وكلاء الذكاء الاصطناعي الخاصين وننشرهم ونشغّلهم.",
+            "usage": "Arabic body text. One size up from Latin body, taller leading."
+          }
+        ]
+      },
+      {
+        "name": "Persian",
+        "family": "persian",
+        "styles": [
+          {
+            "name": "fa-h2",
+            "fontSize": "36px",
+            "lineHeight": "54px",
+            "fontWeight": 700,
+            "sample": "دپارتمان هوش مصنوعی اختصاصی شما",
+            "usage": "Persian section titles. Right-to-left. No letter-spacing."
+          },
+          {
+            "name": "fa-body",
+            "fontSize": "17px",
+            "lineHeight": "30px",
+            "fontWeight": 400,
+            "sample": "هر عامل فقط در محدودهٔ مجوزهایی که می‌دهید کار می‌کند.",
+            "usage": "Persian body text. One size up from Latin body, taller leading."
+          }
+        ]
+      }
+    ]
+  }
+}
